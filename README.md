@@ -31,13 +31,13 @@ The initial compatibility baseline comes from components already suited to our A
 
 | Component | Selected source baseline | License | Attention Signals stage |
 | --- | --- | --- | --- |
-| Kinesis Collector | [Snowplow Collector `2.10.0`](https://github.com/snowplow/stream-collector/tree/2.10.0) | Apache 2.0 | [Public foundation established](https://github.com/AttentionSignals/collector) |
-| Kinesis Enrich | [Snowplow Enrich `3.8.0`](https://github.com/snowplow/enrich/tree/3.8.0) | Apache 2.0 | Baseline identified |
-| S3 Loader | [Snowplow S3 Loader `2.2.8`](https://github.com/snowplow/snowplow-s3-loader/tree/2.2.8) | Apache 2.0 | Baseline identified |
-| Elasticsearch Loader | [Snowplow Elasticsearch Loader `0.10.2`](https://github.com/snowplow/snowplow-elasticsearch-loader/tree/0.10.2) | Apache 2.0 | Baseline identified |
-| Event Recovery | [Snowplow Event Recovery `0.6.0`](https://github.com/snowplow-incubator/snowplow-event-recovery/tree/0.6.0) | Apache 2.0 | Baseline identified |
-| JavaScript Trackers | [`2.14.0`](https://github.com/snowplow/snowplow-javascript-tracker/tree/2.14.0) and [`3.22.1`](https://github.com/snowplow/snowplow-javascript-tracker/tree/3.22.1) | BSD 3-Clause | Baseline identified |
-| Iglu Central Schemas | [Snowplow Iglu Central](https://github.com/snowplow/iglu-central) | Apache 2.0 | Baseline identified |
+| Attention Signals Collector | [`2.10.0` source](https://github.com/snowplow/stream-collector/tree/2.10.0) | Apache 2.0 | [Public foundation established](https://github.com/AttentionSignals/collector) |
+| Attention Signals Enrich | [`3.8.0` source](https://github.com/snowplow/enrich/tree/3.8.0) | Apache 2.0 | Baseline identified |
+| Attention Signals S3 Loader | [`2.2.8` source](https://github.com/snowplow/snowplow-s3-loader/tree/2.2.8) | Apache 2.0 | Baseline identified |
+| Attention Signals Elasticsearch Loader | [`0.10.2` source](https://github.com/snowplow/snowplow-elasticsearch-loader/tree/0.10.2) | Apache 2.0 | Baseline identified |
+| Attention Signals Event Recovery | [`0.6.0` source](https://github.com/snowplow-incubator/snowplow-event-recovery/tree/0.6.0) | Apache 2.0 | Baseline identified |
+| Attention Signals JavaScript Tracker | [`2.14.0`](https://github.com/snowplow/snowplow-javascript-tracker/tree/2.14.0) and [`3.22.1`](https://github.com/snowplow/snowplow-javascript-tracker/tree/3.22.1) | BSD 3-Clause | Baseline identified |
+| Attention Signals Schema Library | [Iglu Central schemas](https://github.com/snowplow/iglu-central) | Apache 2.0 | Baseline identified |
 
 An Iglu-compatible schema registry is also part of the architecture. Its implementation baseline is under review.
 
@@ -70,4 +70,6 @@ This repository currently provides platform architecture and project documentati
 
 ## Open-source stewardship
 
-Attention Signals is committed to clear attribution, license compliance, useful engineering documentation, and transparent project status. Snowplow and related marks remain the property of their respective owners.
+Attention Signals is committed to clear attribution, license compliance, useful engineering documentation, and transparent project status. Our [branding and licensing policy](BRANDING.md) defines product naming, modification licensing, attribution, and compatibility rules for all seven component families.
+
+The Attention Signals name and logo are project brand assets. Snowplow and related marks remain the property of their respective owners.
