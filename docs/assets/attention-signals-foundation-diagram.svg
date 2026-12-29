@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">One foundation. Independent businesses.</title>
+  <desc id="desc">Architecture diagram showing Attention Signals products, partner businesses, and customer applications above the shared Attention Signals collection and enrichment foundation, with event streams and storage below.</desc>
+  <defs>
+    <radialGradient id="blueHalo"><stop stop-color="#00baff" stop-opacity=".12"/><stop offset="1" stop-color="#00baff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="violetHalo"><stop stop-color="#7240e9" stop-opacity=".14"/><stop offset="1" stop-color="#7240e9" stop-opacity="0"/></radialGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00baff"/><stop offset=".55" stop-color="#7240e9"/><stop offset="1" stop-color="#ff4d9d"/></linearGradient>
+    <linearGradient id="core" x1="70" y1="410" x2="1330" y2="610" gradientUnits="userSpaceOnUse"><stop stop-color="#0c192b"/><stop offset="1" stop-color="#17152d"/></linearGradient>
+  </defs>
+  <rect width="1400" height="760" fill="#090e1a"/><ellipse cx="240" cy="600" rx="480" ry="330" fill="url(#blueHalo)"/><ellipse cx="1190" cy="160" rx="440" ry="330" fill="url(#violetHalo)"/>
+  <g stroke="#7286b8" stroke-opacity=".04"><path d="M0 95h1400M0 190h1400M0 285h1400M0 380h1400M0 475h1400M0 570h1400M0 665h1400"/><path d="M140 0v760M350 0v760M560 0v760M770 0v760M980 0v760M1190 0v760"/></g>
+  <g transform="translate(65 42) scale(.52)"><rect x="0" y="28" width="14" height="36" rx="7" fill="#00baff"/><rect x="24" y="14" width="14" height="64" rx="7" fill="#00baff"/><rect x="48" y="0" width="14" height="92" rx="7" fill="#168cf4"/><rect x="72" y="-18" width="14" height="128" rx="7" fill="#ff4d9d"/><rect x="96" y="0" width="14" height="92" rx="7" fill="#7240e9"/><rect x="120" y="14" width="14" height="64" rx="7" fill="#a88bff"/><rect x="144" y="28" width="14" height="36" rx="7" fill="#a88bff"/></g>
+  <text x="170" y="74" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="28" font-weight="750">Attention Signals</text>
+  <text x="1335" y="71" text-anchor="end" fill="#58d4ff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="750" letter-spacing="1.7">FOUNDATION / ECOSYSTEM MODEL</text>
+  <text x="65" y="157" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="47" font-weight="780" letter-spacing="-1.7" word-spacing="5">One foundation. Independent businesses.</text>
+  <text x="65" y="193" fill="#9eabc3" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="19">Shared event infrastructure. Separate products, customers, brands, and roadmaps.</text>
+
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <rect x="70" y="235" width="390" height="125" rx="18" fill="#111a2e" stroke="#00baff" stroke-opacity=".3"/>
+    <text x="98" y="270" fill="#58d4ff" font-size="11" font-weight="750" letter-spacing="1.4">PUBLIC REFERENCE</text><text x="98" y="307" fill="#f8fafc" font-size="23" font-weight="700">Attention Signals products</text><text x="98" y="337" fill="#9eabc3" font-size="15">Attention Signals on Attention Signals</text>
+    <rect x="505" y="235" width="390" height="125" rx="18" fill="#111a2e" stroke="#a88bff" stroke-opacity=".3"/>
+    <text x="533" y="270" fill="#c7b7ff" font-size="11" font-weight="750" letter-spacing="1.4">PARTNER ECOSYSTEM</text><text x="533" y="307" fill="#f8fafc" font-size="23" font-weight="700">Independent businesses</text><text x="533" y="337" fill="#9eabc3" font-size="15">Their brand, customers, and applications</text>
+    <rect x="940" y="235" width="390" height="125" rx="18" fill="#111a2e" stroke="#ff4d9d" stroke-opacity=".3"/>
+    <text x="968" y="270" fill="#ff85be" font-size="11" font-weight="750" letter-spacing="1.4">CUSTOMER OWNERSHIP</text><text x="968" y="307" fill="#f8fafc" font-size="23" font-weight="700">Your next product</text><text x="968" y="337" fill="#9eabc3" font-size="15">Built on a neutral technology layer</text>
+  </g>
+  <g fill="none" stroke="url(#signal)" stroke-width="2.5" stroke-dasharray="4 8"><path d="M265 362v45M700 362v45M1135 362v45"/><path d="M265 405h870"/></g>
+  <rect x="70" y="410" width="1260" height="202" rx="24" fill="url(#core)" stroke="url(#signal)" stroke-opacity=".65"/>
+  <text x="105" y="453" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="730">Attention Signals Collection &amp; Enrichment</text>
+  <text x="1295" y="451" text-anchor="end" fill="#8f9db8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">INDEPENDENTLY MAINTAINED</text>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <rect x="105" y="485" width="270" height="90" rx="14" fill="#0d1728" stroke="#00baff" stroke-opacity=".25"/><text x="130" y="522" fill="#58d4ff" font-size="12" font-weight="750" letter-spacing="1.2">01 / COLLECT</text><text x="130" y="550" fill="#f1f5f9" font-size="16" font-weight="600">Tags · SDKs · endpoints</text>
+    <rect x="400" y="485" width="270" height="90" rx="14" fill="#0d1728" stroke="#168cf4" stroke-opacity=".25"/><text x="425" y="522" fill="#75cfff" font-size="12" font-weight="750" letter-spacing="1.2">02 / ENRICH</text><text x="425" y="550" fill="#f1f5f9" font-size="16" font-weight="600">Context · consent · identity</text>
+    <rect x="695" y="485" width="270" height="90" rx="14" fill="#0d1728" stroke="#a88bff" stroke-opacity=".25"/><text x="720" y="522" fill="#c7b7ff" font-size="12" font-weight="750" letter-spacing="1.2">03 / VALIDATE</text><text x="720" y="550" fill="#f1f5f9" font-size="16" font-weight="600">Schemas · quality · lineage</text>
+    <rect x="990" y="485" width="305" height="90" rx="14" fill="#0d1728" stroke="#ff4d9d" stroke-opacity=".25"/><text x="1015" y="522" fill="#ff85be" font-size="12" font-weight="750" letter-spacing="1.2">04 / RECOVER</text><text x="1015" y="550" fill="#f1f5f9" font-size="16" font-weight="600">Diagnostics · replay · resilience</text>
+  </g>
+  <path d="M700 614v35" stroke="#a88bff" stroke-width="2.5" stroke-dasharray="4 7"/>
+  <text x="700" y="678" text-anchor="middle" fill="#b3bdd1" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="15" font-weight="600">Event streams · storage loaders · existing measurement, audience, and analytics systems</text>
+  <text x="700" y="725" text-anchor="middle" fill="#71809e" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="700" letter-spacing="2">OPEN FOUNDATIONS. INDEPENDENTLY ENGINEERED.</text>
+</svg>

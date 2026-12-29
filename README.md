@@ -20,17 +20,7 @@ Our own Attention Signals products will use this foundation as it reaches produc
 
 The long-term objective is an ecosystem of independent businesses built on Attention Signals, demonstrated through real production reference implementations.
 
-```text
-Tags, SDKs, and event sources
-              ↓
-      Attention Signals Collector
-              ↓
-   Enrichment and event validation
-              ↓
-     Event streams and storage loaders
-              ↓
- Existing measurement, audience, and analytics systems
-```
+![Attention Signals products, independent businesses, and customer applications above the shared collection and enrichment foundation](docs/assets/attention-signals-foundation-diagram.png)
 
 Our improvement directions are:
 
