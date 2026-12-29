@@ -12,6 +12,14 @@ This repository is the public map of that work: source baselines, engineering pr
 
 The pipeline supplies reliable, well-described data to established downstream attribution, audience, analytics, and managed-media systems. The current initiative is focused on the collection and enrichment foundation beneath those capabilities.
 
+## A foundation for independent businesses
+
+Attention Signals is the shared technology layer on which independent products and businesses can build. Each application can have its own customers, roadmap, brand, and business model while using the same collection and enrichment infrastructure.
+
+Our own Attention Signals products will use this foundation as it reaches production, creating a public **“Attention Signals on Attention Signals”** reference model. Partners and customers can then build separate applications and customer experiences on the same neutral technology layer.
+
+The long-term objective is an ecosystem of independent businesses built on Attention Signals, demonstrated through real production reference implementations.
+
 ```text
 Tags, SDKs, and event sources
               ↓
